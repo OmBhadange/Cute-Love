@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Chewy", system-ui;
+}
+
+body {
+    background: linear-gradient(135deg,#ffdde1,#ee9ca7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+}
+
+.heart {
+    font-size: 90px;
+    animation: heartbeat 1s infinite;
+}
+
+@keyframes heartbeat {
+    0%{transform: scale(1);}
+    50%{transform: scale(1.2);}
+    100%{transform: scale(1);}
+}
+
+.boy {
+    font-size: 70px;
+    position: relative;
+    left: -350px;
+    margin-top: 20px;
+    transition: 3s;
+}
+
+.message {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: 1s;
+    margin-top: 40px;
+}
+
+.message h1 {
+    color: #ff0066;
+    margin-bottom: 20px;
+}
+
+.message p{
+    color: #333;
+    font-size: 22px;
+    line-height: 35px;
+    margin-bottom: 25px;
+}
+
+button {
+    border:none;
+    padding: 15px 35px;
+    background: #ff4d6d;
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: .3s;
+}
+
+button:hover {
+    background-color: #ff1744;
+    transform: scale(1.09);
+}
+
+.floatHeart{
+    position: absolute;
+    font-size: 30px;
+    animation: float 4s linear forwards;
+}
+
+@keyframes float {
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateY(-700px);
+        opacity: 0;
+    }
+}
